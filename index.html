@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSpace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress" id="progressBar"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">CyberSpace</a>
+      <div class="nav-links" aria-label="Main navigation">
+        <a href="#articles">Articles</a>
+        <a href="articleSE.html">Featured</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Cybersecurity field notes</p>
+      <h1 id="page-title">Practical Notes on Cybersecurity</h1>
+      <p class="intro-copy">
+        Made for and by curious technologists who prefer signal over noise.
+      </p>
+    </section>
+
+    <section class="controls" aria-label="Article controls">
+      <label class="search">
+        <span>Search articles</span>
+        <input id="searchInput" type="search" placeholder="Search by topic, tool, or tag">
+      </label>
+      <div class="tag-list" id="tagList" aria-label="Filter by tag"></div>
+    </section>
+
+    <section class="post-layout" id="articles" aria-labelledby="articles-title">
+      <div class="section-heading">
+        
+        <h2 id="articles-title">Latest Articles</h2>
+        <p id="postCount"></p>
+      </div>
+      <div class="posts" id="postsContainer"></div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>
+        This is a lightweight static cybersecurity blog created by Mohamed Abdirahman. As an enthusiastic student of cybersecurity, I wanted a single 
+        place to share and store what I learn about in technology and cybersecurity. This ranges from labs and simulations, 
+        practice/studies for certifications and any interesting topics I discover.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> CyberSpace. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

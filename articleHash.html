@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="article.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">CyberSpace</a>
+      <div class="nav-links">
+        <a href="index.html">Articles</a>
+        <a href="#notes">Notes</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="article">
+      <header class="article-header">
+        <p class="eyebrow">Cybersecurity / Hashcat</p>
+        <h1>Introduction to Hashcat</h1>
+        <p class="dek">
+          Cracking Password Hashes with Hashcat. 
+        </p>
+        <div class="article-meta">
+          <span>by Mohamed Abdirahman</span>
+          <time datetime="2026-05-08">April 25, 2026</time>
+          <span>5 min read</span>
+        </div>
+      </header>
+
+      <figure class="hero-photo">
+        
+        <div class="photo-slot">
+
+          <img src="/images/hashcat.jpg" alt="">
+        </div>
+
+      </figure>
+
+      <div class="article-grid">
+        <aside class="toc" aria-label="Article contents">
+          <p>Contents</p>
+          <a href="#context">Context</a>
+          <a href="#SETools">Overview</a>
+          <a href="#evidence">Result</a>
+          <a href="#notes">Notes</a>
+        </aside>
+
+        <div class="article-body">
+          <section id="context">
+            <h2>Context</h2>
+            <p>
+              Hashcat is a password recovery and password auditing tool used to crack password hashes. When a system stores passwords, it often stores the hash instead of the plaintext password. During a security assessment, you may obtain password hashes and use Hashcat to determine the original passwords.
+            </p>
+
+          </section>
+
+          <section id="SETools">
+            <h2>How Hashcat Works</h2>
+            <p>
+              Hashcat takes a hash or a list of hashes. It then hashes candidate passwords and compares the results to the target hash. For our examples lets use:
+              <br><strong>
+              <p>48bb6e862e54f2a795ffc4e541caed4d </p>  
+              <p>CBFDAC6008F9CAB4083784CBD1874F76618D2A97  </p> 
+              <p>1C8BFE8F801D79745C4631D09FFF36C82AA37FC4CCE4FC946683D7B336B63032 </p>    </strong>     
+            <p>It is important to know what types of algorithms the hash is using. Common ones you see are SHA-1, MD5 (Message Digest 5) or the more advanced SHA-256. These are not considered secure. A more secure hashing algorithm is something like bcrypt. To discover the type of hash, just utilize <a href="https://hashes.com/en/tools/hash_identifier" target="_blank" rel="noopener noreferrer">Hashes.com</a> .</p>.
+                <p>This tells us that we have a MD5 Hash, a SHA-1 Hash and a SHA-256 Hash.</p>
+            </p>
+            
+            <h3>Cracking the Hash</h3>
+            <p> For our first example, which is an MD5 hash, lets use the command:
+                <p> <strong>hashcat -m 100 hashes.txt /usr/share/wordlists/rockyou.txt.gz  
+            </strong>
+            </p>
+            <p> This command has the parameter -m to specify the hashing algorithm used. It also references our hash which we have stored in hashes.txt and the dictionary of passwords we will use to compare to, which is the rockyou.txt file. </p>
+
+            </p>
+
+            <h3> Result</h3>
+            <p> The result is:
+                <p> 
+                <strong>48bb6e862e54f2a795ffc4e541caed4d:easy</strong>  </p>
+            </p>
+            <p>The password was determined to be "easy", which is also what it is like to use this tool. </p>
+
+          </section>
+
+          <figure class="inline-photo">
+            <div class="photo-slot small">
+              <img src="images/socialeng2.png" alt=""width="450" style="vertical-align: middle;">
+
+            </div>
+
+            <blockquote>
+            Only use these tools for educational purposes or if given clear permission to.
+            </blockquote>
+
+          </section>
+
+          <section id="notes">
+            <h2>Analyst Notes</h2>
+            <p>
+              Hashcat is a very interesting tool to use and learn about. As hashing algorithms get stronger, so do tools like hashcat. I learned a lot about password security and navigating kali linux to operate a powerful tool like Hashcat. Next time, let's explore password tools like John the Ripper or Medusa.
+            </p>
+            <div class="tags">
+              <span>passwords</span>
+              <span>hashcat</span>
+              <span>kali linux</span>
+            </div>
+          </section>
+
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <p></p>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Signal &amp; Shell</p>
+  </footer>
+
+  <script src="article.js"></script>
+</body>
+</html>

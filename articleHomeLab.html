@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="article.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">CyberSpace</a>
+      <div class="nav-links">
+        <a href="index.html">Articles</a>
+        <a href="#notes">Notes</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="article">
+      <header class="article-header">
+        <p class="eyebrow">Cybersecurity / Home Lab</p>
+        <h1>Creating My Own Lab Environment</h1>
+        <p class="dek">
+          How I built my home lab
+        </p>
+        <div class="article-meta">
+          <span>by Mohamed Abdirahman</span>
+          <time datetime="2026-05-08">March 1, 2026</time>
+          <span>6 min read</span>
+        </div>
+      </header>
+
+      <figure class="hero-photo">
+        
+        <div class="photo-slot">
+
+          <img src="/images/cmd.png" alt="Command Prompt"width="550" style="vertical-align: middle;">
+        </div>
+
+      </figure>
+
+      <div class="article-grid">
+        <aside class="toc" aria-label="Article contents">
+          <p>Contents</p>
+          <a href="#context">Set-up</a>
+          <a href="#SETools">Steps</a>
+          <a href="#evidence">Settings</a>
+          <a href="#notes">Notes</a>
+        </aside>
+
+        <div class="article-body">
+          <section id="context">
+            <h2>Context</h2>
+            <p>
+              Having a space to work in and test is very useful. Here you can break things and fix them. You can watch what you learn in real time in a simulation environment. I used a Kali Linux virtual machine and Metasploitable. Metasploitable is vulnerable by design and allows you to practice many of the concepts included in the OWASP Top Ten Vulnerabilities List.
+            </p>
+
+          </section>
+
+          <section id="SETools">
+            <h2>Set-up Steps</h2>
+            <h4>Install VirtualBox</h4>
+            <p>Download <a href="https://www.virtualbox.org/wiki/Downloads">Oracle VirtualBox</a>.Select the Windows installation.</p>
+            <h4>Download Kali Linux</h4>
+            <p>Download the pre-built<a href="https://www.kali.org/get-kali/#kali-virtual-machines">Kali Linux VM</a>. Use 7-zip to extract the files.</p>
+            <h4>Run the Machine</h4>
+            <p>Open VirtualBox and select open. Now select the Kali .vbox file.</p>
+            <h4>Settings</h4>
+            <p>Set your settings to 2 or 4 CPUs, 4 or 8 gB ram, maximum video and NAT network settings. This can change based on the computers capabilities</p>
+            <blockquote>
+              You now have your own playground. Have fun!
+            </blockquote>
+          </section>
+
+          <figure class="inline-photo">
+            <div class="photo-slot small">
+              <img src="" alt=""width="450" style="vertical-align: middle;">
+
+            </div>
+            
+          </figure>
+
+          <section id="evidence">
+            <br> 
+
+            <blockquote>
+            Only use these tools for educational purposes or if given clear permission to.
+            </blockquote>
+
+          </section>
+
+          <section id="notes">
+            <h2>Analyst Notes</h2>
+            <p>
+              This lab setup has infinite possibilities. My main goals with it are to learn more scripting, learn about network traffic and to understand flags that indicate malicious intentions or programs.
+            </p>
+            <div class="tags">
+              <span>home-lab</span>
+              <span>cyber-security</span>
+              <span>incident response</span>
+            </div>
+          </section>
+
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <p></p>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Signal &amp; Shell</p>
+  </footer>
+
+  <script src="article.js"></script>
+</body>
+</html>

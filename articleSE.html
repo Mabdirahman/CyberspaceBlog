@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="article.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">CyberSpace</a>
+      <div class="nav-links">
+        <a href="index.html">Articles</a>
+        <a href="#notes">Notes</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="article">
+      <header class="article-header">
+        <p class="eyebrow">Cybersecurity / Social Engineering</p>
+        <h1>Social Engineering: The Other Side of Information Security</h1>
+        <p class="dek">
+          A practical summary of technical and non-technical social engineering. 
+        </p>
+        <div class="article-meta">
+          <span>by Mohamed Abdirahman</span>
+          <time datetime="2026-05-08">April 8, 2026</time>
+          <span>8 min read</span>
+        </div>
+      </header>
+
+      <figure class="hero-photo">
+        
+        <div class="photo-slot">
+
+          <img src="/images/social-engineering.png" alt="">
+        </div>
+
+      </figure>
+
+      <div class="article-grid">
+        <aside class="toc" aria-label="Article contents">
+          <p>Contents</p>
+          <a href="#context">Context</a>
+          <a href="#SETools">Overview</a>
+          <a href="#evidence">Tools</a>
+          <a href="#notes">Notes</a>
+        </aside>
+
+        <div class="article-body">
+          <section id="context">
+            <h2>Context</h2>
+            <p>
+              Socail Engineering plays a major role in cybersecurity. The first thing many learn about the security of their data is that the human aspect is the weakest link. Despite highly sophisticated tools designed to protect our cyber assets, data breaches occur all the time through human error. Raising awareness of cyber threats must not be overlooked and can make all the difference.
+            </p>
+            <p>
+              Whether it is through technical tools or a friendly smile, there are many attack vectors available to the modern threat actor. Lets discuss some important themes within social engineering.
+            </p>
+          </section>
+
+          <section id="SETools">
+            <h2>What is Social Engineering?</h2>
+            <p>
+              Social Engineering is defined as the use of psychological pressure to influence people to perform actions or divulge confidential information. A common form od social engineering you may be familiar with is phishing. Phishing attemts to trick a person into revealing valueble information to what they thought was a trusted source. Social engineering relies on human weakness. It can exploit someones kindness or simple misunderstanding.
+              Here are some more types of social engineering:           
+            </p>
+            <h3>Pretexting</h3>
+            <p> Creating a fake scenario or lie to increase the chance of someone revealing information they would not reveal otherwise. An example would be creating a sense of urgency by telling someone that their account has been hacked and they must act quickly to save it.</p>
+            <h3>Watering Hole</h3>
+            <p> This form of social engineering abuses the trust that users have in websites they frequent. While an unknown website can seem suspicious, a website someone visits often gives them a sense of security, making it an ideal target for an attacker.</p>
+            <blockquote>
+              Your organization is only as secure as its weakest link
+            </blockquote>
+          </section>
+
+          <figure class="inline-photo">
+            <div class="photo-slot small">
+              <img src="images/socialeng2.png" alt=""width="450" style="vertical-align: middle;">
+
+            </div>
+            <figcaption>Inline visuals are useful for indicators, timelines, and decision points.</figcaption>
+          </figure>
+
+          <section id="evidence">
+            <h2>Social Engineering Tools</h2>
+            <p>
+              There are many tools at the disposal of the modern threat actor. Some of which are quite sophisticated. Lets discuss a few of them. 
+            </p>
+            <h3>Social Engineer Toolkit (SET)</h3>
+            <p>The Socail Engineer Toolkit is an open source, python based framework used by security professionals to automate various types of social engineering attacks. This tool comes equipped with the ability to clone websites, harvest credentials and generate malicious QR codes.</p>
+            <h3>Metasploit</h3>
+            <p>Metasploit is a general penetration testing tool that offers much more than social engineering tools. As far as social engineering though, it offers powerful modules that can set up fake SMB servers to captrure credentials and also has the capability to create malicious payloads that can be delivered to targets.</p>
+            <h3>Other Noteworthy Tools</h3>
+            <p>A few of my personal favorites include GoPhish which is a open source toolkit designed to manage large scale phishing campaigns. Anither is Blackeye, which is one of the first tools I learned about. This tool can help you clone websites such as LinkedIn or Facebook. These cloned websites can be used to trick users into typing in their credentials.</p>
+            <blockquote>
+            Only use these tools for educational purposes or if given clear permission to.
+            </blockquote>
+
+          </section>
+
+          <section id="notes">
+            <h2>Analyst Notes</h2>
+            <p>
+              This page covers a very important topic in the world of cybersecurity. There have been many breaches caused by successful social engineering. When you have permission to perform these tests and assessments, it allows you to take a creative approach to problem solving. 
+            </p>
+            <div class="tags">
+              <span>phishing</span>
+              <span>email security</span>
+              <span>incident response</span>
+            </div>
+          </section>
+
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <p></p>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Signal &amp; Shell</p>
+  </footer>
+
+  <script src="article.js"></script>
+</body>
+</html>

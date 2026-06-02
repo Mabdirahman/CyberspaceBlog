@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="article.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">CyberSpace</a>
+      <div class="nav-links">
+        <a href="index.html">Articles</a>
+        <a href="#notes">Notes</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="article">
+      <header class="article-header">
+        <p class="eyebrow">Cybersecurity / GoPhish</p>
+        <h1>Learning about GoPhish</h1>
+        <p class="dek">
+          What I discovered while playing with this open source phishing campaign tool.
+        </p>
+        <div class="article-meta">
+          <span>by Mohamed Abdirahman</span>
+          <time datetime="2026-02-24">February 24, 2026</time>
+          <span>6 min read</span>
+        </div>
+      </header>
+
+      <figure class="hero-photo">
+        
+        <div class="photo-slot">
+
+          <img src="/images/gophis.png" alt="GoPhish"width="550" style="vertical-align: middle;">
+        </div>
+
+      </figure>
+
+      <div class="article-grid">
+        <aside class="toc" aria-label="Article contents">
+          <p>Contents</p>
+          <a href="#context">What is GoPhish</a>
+          <a href="#SETools">A Test Run</a>
+          <a href="#evidence">Settings</a>
+          <a href="#notes">Notes</a>
+        </aside>
+
+        <div class="article-body">
+          <section id="context">
+            <h2>What is GoPhish</h2>
+            <p>
+              Gophish is a powerful, open-source phishing framework designed for security professionals and organizations to simulate real-world phishing attacks and test their employees' security awareness. It is written in the Go programming language, making it easy to deploy on Windows, macOS, and Linux.
+            </p>
+
+          </section>
+
+          <section id="SETools">
+            <h2>A Test Run</h2>
+            <p>First I launched GoPhish on Kali by searching for it in my applications. I then logged in with the defaul credentials. Here, GoPhish will prompt us to create a new password. We are now at the dashboard.
+            </p>
+            <br>
+            <p>I have created a test gmail. What I needed to do on this email was obtain an app password. This is set up in the gmail settings. </p>
+            <h4>Landing Page</h4>
+            <p>Let's grab a landing page from a popular site like Google. We will use the Social Engineering Toolkit (SET). Just copy the template from the directory /usr/share/set/src/html/templates/google. Next open index.template, view source on browser, copy and paste the code to the landing page on GoPhish. Select Capture Submitted Data and Capture Passwords.</p>
+            <h4>Email Template</h4>
+            <p>We can use the formatting of any template. For example we can use a passowrd recovery email sent to us by Google. Let's right click the email, show original, copy to clipboard, paste the email to GoPhish template page and select change link to sender. Now we can select envelope sender, enter a subject and ad tracking image to see when the email is opened.</p>
+            <h4>Groups and Campaign</h4>
+            <p>Lastly let's check out the groups tab where we can have a group of recipients. Another important feature is the Campaign tab where we can see all info about this campaign such as how many emails opened, different credentials and the overall performance of or campaign.</p>
+            <blockquote>
+              You now have your own playground. Have fun!
+            </blockquote>
+          </section>
+
+          <figure class="inline-photo">
+            <div class="photo-slot small">
+              <img src="" alt=""width="450" style="vertical-align: middle;">
+
+            </div>
+            
+          </figure>
+
+          <section id="evidence">
+            <br> 
+
+            <blockquote>
+            Only use these tools for educational purposes or if given clear permission to.
+            </blockquote>
+
+          </section>
+
+          <section id="notes">
+            <h2>Analyst Notes</h2>
+            <p>
+              This experiment showed me how easy it is to phish. This is a fantastic tool for phishing campaigns and managing them. This is a great way to ensure your organization is secure from phishing and aware of the risks.
+            </p>
+            <div class="tags">
+              <span>home-lab</span>
+              <span>cyber-security</span>
+              <span>phishing</span>
+              <span>email</span>
+            </div>
+          </section>
+
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <p></p>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Signal &amp; Shell</p>
+  </footer>
+
+  <script src="article.js"></script>
+</body>
+</html>
